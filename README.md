@@ -326,3 +326,12 @@ Dependency licensing requires attention before commercial or public redistributi
 - NumPy: BSD-style licensing
 
 The software owner should add an explicit project license and verify dependency-license compatibility before release.
+
+---
+
+<div align="center">
+
+**Tags & Hashtags:**
+`#everythingaddyourself` `#chessvision` `#computervision` `#opencv` `#python` `#chessai`
+
+</div>
